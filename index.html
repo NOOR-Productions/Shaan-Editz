@@ -99,7 +99,8 @@ h1 em{font-style:italic}
 
 .mg{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
 .tl{position:relative;aspect-ratio:1/1.08;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.1)}
-.tl b{position:absolute;inset:0}
+.tl b{position:absolute;inset:0;background:#14052e}
+.tl b img{display:block;width:100%;height:100%;object-fit:cover}
 .tl u{position:absolute;left:8px;top:8px;text-decoration:none;font-size:10px}
 .tl i{position:absolute;left:7px;bottom:7px;font:500 10px/1 var(--mono);padding:4px 8px;border-radius:99px;background:rgba(0,0,0,.55);font-style:normal}
 .tl s{position:absolute;right:6px;top:6px;width:22px;height:22px;border-radius:50%;background:rgba(0,0,0,.45);display:grid;place-items:center;text-decoration:none;font-size:9px;letter-spacing:1px}
@@ -449,7 +450,7 @@ var $=function(s){return document.querySelector(s)};
    and edit the 5 values.
      title : name shown on the tile (write & as &amp;)
      time  : length label, e.g. '00:45'
-     thumb : small thumbnail .jpg
+     thumb : small thumbnail .webp
      src   : the video file, or a full https:// link
      ratio : '9:16' (vertical), '16:9' (wide), '1:1' or '4:5'
      cat   : (optional) filter chip: 'Reels', 'Intros', 'Cooking', 'Cinematic' or any name you like.
@@ -457,29 +458,33 @@ var $=function(s){return document.querySelector(s)};
    Rules: no spaces in file names. End every line with a comma.
 ================================================ */
 var VIDEOS=[
-  {title:'Fashion',      time:'00:30', thumb:'assets/thumbs/fashion.jpg',      src:'assets/videos/fashion.mp4',      ratio:'9:16'},
-  {title:'Podcast',      time:'00:31', thumb:'assets/thumbs/podcast.jpg',      src:'assets/videos/podcast.mp4',      ratio:'9:16'},
-  {title:'Talking-Head', time:'00:55', thumb:'assets/thumbs/talking-head.jpg', src:'assets/videos/talking-head.mp4', ratio:'9:16'},
-  {title:'Cinematic',    time:'00:18', thumb:'assets/thumbs/cinematic.jpg',    src:'assets/videos/cinematic.mp4',    ratio:'9:16'},
-  {title:'Reel',         time:'00:46', thumb:'assets/thumbs/reel.jpg',         src:'assets/videos/reel.mp4',         ratio:'9:16'},
+  {title:'Fashion',      time:'00:30', thumb:'assets/thumbs/fashion.webp',      src:'assets/videos/fashion.mp4',      ratio:'9:16'},
+  {title:'Podcast',      time:'00:31', thumb:'assets/thumbs/podcast.webp',      src:'assets/videos/podcast.mp4',      ratio:'9:16'},
+  {title:'Talking-Head', time:'00:55', thumb:'assets/thumbs/talking-head.webp', src:'assets/videos/talking-head.mp4', ratio:'9:16'},
+  {title:'Cinematic',    time:'00:18', thumb:'assets/thumbs/cinematic.webp',    src:'assets/videos/cinematic.mp4',    ratio:'9:16'},
+  {title:'Reel',         time:'00:46', thumb:'assets/thumbs/reel.webp',         src:'assets/videos/reel.mp4',         ratio:'9:16'},
   
-  {title:'Talking-Head2', time:'00:42', thumb:'assets/thumbs/talkinghead2.jpg', src:'assets/videos/talkinghead2.mp4', ratio:'9:16'},
-  {title: 'Reel2', time: '00:33', thumb: 'assets/thumbs/reel2.jpg', src: 'assets/videos/reel2.mp4', ratio: '9:16'},
-  {title: 'Promo', time: '00:34', thumb: 'assets/thumbs/promo.jpg', src: 'assets/videos/promo.mp4', ratio: '9:16'},
-  {title: 'AI-Edit', time: '00:46', thumb: 'assets/thumbs/AI-Edit.jpg', src: 'assets/videos/AI-Edit.mp4', ratio: '9:16'},
-  {title: 'Reel3', time: '00:17', thumb: 'assets/thumbs/reel3.jpg', src: 'assets/videos/reel3.mp4', ratio: '9:16'},
+  {title:'Talking-Head2', time:'00:42', thumb:'assets/thumbs/talkinghead2.webp', src:'assets/videos/talkinghead2.mp4', ratio:'135:238'},
+  {title: 'Reel2', time: '00:33', thumb: 'assets/thumbs/reel2.webp', src: 'assets/videos/reel2.mp4', ratio: '9:16'},
+  {title: 'Promo', time: '00:34', thumb: 'assets/thumbs/promo.webp', src: 'assets/videos/promo.mp4', ratio: '9:16'},
+  {title: 'AI-Edit', time: '00:46', thumb: 'assets/thumbs/AI-Edit.webp', src: 'assets/videos/AI-Edit.mp4', ratio: '9:16'},
+  {title: 'Reel3', time: '00:17', thumb: 'assets/thumbs/reel3.webp', src: 'assets/videos/reel3.mp4', ratio: '9:16'},
 
-  {title: 'YouTube_Intro', time: '00:23', thumb: 'assets/thumbs/YouTube_Intro.jpg', src: 'assets/videos/YouTube_Intro.mp4', ratio: '16:9'},
-  {title: 'AI_Edit2', time: '00:21', thumb: 'assets/thumbs/AI_Edit2.jpg', src: 'assets/videos/AI_Edit2.mp4', ratio: '16:9'},
-  {title: 'Reel4', time: '00:41', thumb: 'assets/thumbs/reel4.jpg', src: 'assets/videos/reel4.mp4', ratio: '9:16'},
-  {title: 'YouTube_Intro2', time: '00:14', thumb: 'assets/thumbs/YouTube_Intro2.jpg', src: 'assets/videos/YouTube_Intro2.mp4', ratio: '16:9'},
+  {title: 'YouTube_Intro', time: '00:23', thumb: 'assets/thumbs/YouTube_Intro.webp', src: 'assets/videos/YouTube_Intro.mp4', ratio: '16:9'},
+  {title: 'AI_Edit2', time: '00:21', thumb: 'assets/thumbs/AI_Edit2.webp', src: 'assets/videos/AI_Edit2.mp4', ratio: '16:9'},
+  {title: 'Reel4', time: '00:41', thumb: 'assets/thumbs/reel4.webp', src: 'assets/videos/reel4.mp4', ratio: '9:16'},
+  {title: 'YouTube_Intro2', time: '00:14', thumb: 'assets/thumbs/YouTube_Intro2.webp', src: 'assets/videos/YouTube_Intro2.mp4', ratio: '16:9'},
   
   
+  {title:'Motion Graphics', time:'00:15', thumb:'assets/thumbs/motion-graphics.webp', src:'assets/videos/motion-graphics.mp4', ratio:'16:9', cat:'Motion Graphics'},
+  {title:'Real Estate Tour', time:'01:19', thumb:'assets/thumbs/real-estate-tour.webp', src:'assets/videos/real-estate-tour.mp4', ratio:'9:16', cat:'Real Estate'},
+  {title:'Real Estate Townhouse', time:'00:27', thumb:'assets/thumbs/real-estate-townhouse.webp', src:'assets/videos/real-estate-townhouse.mp4', ratio:'9:16', cat:'Real Estate'},
+  {title:'Real Estate Story', time:'00:35', thumb:'assets/thumbs/real-estate-story.webp', src:'assets/videos/real-estate-story.mp4', ratio:'9:16', cat:'Real Estate'},
   /* paste new videos above this line */
 ];
 var PER_ROW=4; /* tiles per page on desktop (a wide 16:9 tile counts as 2) and per row on the static page */
 /* category chips: a video's category is its  cat:'...'  value; without one it is guessed from the title */
-var CAT_ORDER=['Reels','Intros','Cooking','Cinematic','AI Edit','Talking Head','Promo','Podcast','Fashion'];
+var CAT_ORDER=['Reels','Intros','Cooking','Cinematic','AI Edit','Talking Head','Promo','Podcast','Fashion','Real Estate','Motion Graphics'];
 function catOf(v){
   if(v.cat)return v.cat;
   var s=(v.title||'').toLowerCase();
@@ -506,7 +511,7 @@ var T=VIDEOS.map(function(v){var p=(v.ratio||'9:16').split(':');return [v.title,
     var base=t[0].replace(/[-_ ]*\d+$/,''),m=t[0].match(/(\d+)$/),k=m?+m[1]:1,nm=base.replace(/[-_]/g,' ');
     return nm+(cnt[base.toLowerCase()]>1?' <span class="nb">'+(k<10?'0':'')+k+'</span>':'');
   }
-  function tile(t,n){return '<div class="tl'+(t[4]>1?' wide':'')+'" data-i="'+n+'"><b style="background:#14052e url('+t[2]+') center/cover"></b><u>'+label(t)+'</u><i>'+t[1]+'</i></div>'}
+  function tile(t,n){return '<div class="tl'+(t[4]>1?' wide':'')+'" data-i="'+n+'"><b><img src="'+t[2]+'" alt="" loading="lazy" decoding="async"></b><u>'+label(t)+'</u><i>'+t[1]+'</i></div>'}
   /* categories that actually have videos, in a sensible order */
   var seen={};T.forEach(function(t){seen[t[5]]=(seen[t[5]]||0)+1});
   var cats=CAT_ORDER.filter(function(c){return seen[c]});

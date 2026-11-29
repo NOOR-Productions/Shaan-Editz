@@ -1,0 +1,186 @@
+[
+  {
+    "source": "assets/thumbs/AI-Edit.jpg",
+    "output": "assets/thumbs/AI-Edit.webp",
+    "before": 51965,
+    "after": 55696,
+    "dimensions": [
+      429,
+      768
+    ]
+  },
+  {
+    "source": "assets/thumbs/AI_Edit2.jpg",
+    "output": "assets/thumbs/AI_Edit2.webp",
+    "before": 70729,
+    "after": 52310,
+    "dimensions": [
+      1366,
+      768
+    ]
+  },
+  {
+    "source": "assets/thumbs/YouTube_Intro.jpg",
+    "output": "assets/thumbs/YouTube_Intro.webp",
+    "before": 161588,
+    "after": 175932,
+    "dimensions": [
+      1366,
+      768
+    ]
+  },
+  {
+    "source": "assets/thumbs/YouTube_Intro2.jpg",
+    "output": "assets/thumbs/YouTube_Intro2.webp",
+    "before": 154246,
+    "after": 178816,
+    "dimensions": [
+      1368,
+      770
+    ]
+  },
+  {
+    "source": "assets/thumbs/cinematic.jpg",
+    "output": "assets/thumbs/cinematic.webp",
+    "before": 12304,
+    "after": 9904,
+    "dimensions": [
+      387,
+      219
+    ]
+  },
+  {
+    "source": "assets/thumbs/fashion.jpg",
+    "output": "assets/thumbs/fashion.webp",
+    "before": 33575,
+    "after": 29536,
+    "dimensions": [
+      385,
+      684
+    ]
+  },
+  {
+    "source": "assets/thumbs/podcast.jpg",
+    "output": "assets/thumbs/podcast.webp",
+    "before": 42584,
+    "after": 32434,
+    "dimensions": [
+      433,
+      768
+    ]
+  },
+  {
+    "source": "assets/thumbs/promo.jpg",
+    "output": "assets/thumbs/promo.webp",
+    "before": 31954,
+    "after": 30048,
+    "dimensions": [
+      429,
+      768
+    ]
+  },
+  {
+    "source": "assets/thumbs/reel.jpg",
+    "output": "assets/thumbs/reel.webp",
+    "before": 78560,
+    "after": 74500,
+    "dimensions": [
+      431,
+      768
+    ]
+  },
+  {
+    "source": "assets/thumbs/reel2.jpg",
+    "output": "assets/thumbs/reel2.webp",
+    "before": 40590,
+    "after": 39782,
+    "dimensions": [
+      428,
+      768
+    ]
+  },
+  {
+    "source": "assets/thumbs/reel3.jpg",
+    "output": "assets/thumbs/reel3.webp",
+    "before": 66405,
+    "after": 82892,
+    "dimensions": [
+      430,
+      768
+    ]
+  },
+  {
+    "source": "assets/thumbs/reel4.jpg",
+    "output": "assets/thumbs/reel4.webp",
+    "before": 22005,
+    "after": 16250,
+    "dimensions": [
+      429,
+      768
+    ]
+  },
+  {
+    "source": "assets/thumbs/talking-head.jpg",
+    "output": "assets/thumbs/talking-head.webp",
+    "before": 25173,
+    "after": 19752,
+    "dimensions": [
+      426,
+      768
+    ]
+  },
+  {
+    "source": "assets/thumbs/talkinghead2.jpg",
+    "output": "assets/thumbs/talkinghead2.webp",
+    "before": 32736,
+    "after": 31700,
+    "dimensions": [
+      432,
+      768
+    ]
+  },
+  {
+    "source": "VID-20261124-WA0037.mp4",
+    "output": "assets/thumbs/motion-graphics.webp",
+    "timestamp": 7.98,
+    "before": 0,
+    "after": 87366,
+    "dimensions": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "Real Estate.mp4",
+    "output": "assets/thumbs/real-estate-tour.webp",
+    "timestamp": 14.28,
+    "before": 0,
+    "after": 35944,
+    "dimensions": [
+      540,
+      960
+    ]
+  },
+  {
+    "source": "Real ESTATE Edit.mp4",
+    "output": "assets/thumbs/real-estate-townhouse.webp",
+    "timestamp": 9.58,
+    "before": 0,
+    "after": 85750,
+    "dimensions": [
+      540,
+      960
+    ]
+  },
+  {
+    "source": "Real estate Edit .mp4",
+    "output": "assets/thumbs/real-estate-story.webp",
+    "timestamp": 19.28,
+    "before": 0,
+    "after": 86952,
+    "dimensions": [
+      540,
+      960
+    ]
+  }
+]
