@@ -560,6 +560,8 @@ var T=VIDEOS.map(function(v){var p=(v.ratio||'9:16').split(':');return [v.title,
     cur=Math.max(0,Math.min(np-1,k));
     var trk=mg.querySelector('.trk');if(!trk)return;
     trk.style.transform='translateX('+(-cur*100)+'%)';
+    /* Load the active page explicitly: native lazy loading can miss transformed 3D cards. */
+    [].forEach.call(trk.children[cur].querySelectorAll('img'),function(img){img.loading='eager'});
     [].forEach.call(mg.querySelectorAll('.dots button'),function(d,j){d.classList.toggle('on',j===cur)});
     mg.querySelector('[data-pg=prev]').disabled=cur===0;mg.querySelector('[data-pg=next]').disabled=cur===np-1;
   }

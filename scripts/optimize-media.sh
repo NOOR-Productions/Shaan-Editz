@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Usage: optimize-media.sh SOURCE OUTPUT.mp4 copy|CRF
 # Inspect with ffprobe first. Choose CRF individually; 18-20 is a useful quality-first trial.
-# copy retains encoded video/audio; CRF uses fast-preset H.264, original dimensions/timing and copied audio.
+# copy retains encoded video/audio; CRF preserves dimensions/timing and copies audio.
+# MEDIA_PRESET defaults to fast; veryfast, medium and slow are also supported.
 set -euo pipefail
 [[ $# == 3 ]] || { echo "Usage: $0 SOURCE OUTPUT.mp4 copy|CRF" >&2; exit 2; }
 command -v ffmpeg >/dev/null
