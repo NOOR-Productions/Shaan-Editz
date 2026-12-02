@@ -3,141 +3,155 @@
     "source": "assets/thumbs/AI-Edit.jpg",
     "output": "assets/thumbs/AI-Edit.webp",
     "before": 51965,
-    "after": 55696,
+    "after": 38104,
     "dimensions": [
       429,
       768
-    ]
+    ],
+    "quality": 82
   },
   {
     "source": "assets/thumbs/AI_Edit2.jpg",
     "output": "assets/thumbs/AI_Edit2.webp",
     "before": 70729,
-    "after": 52310,
+    "after": 31366,
     "dimensions": [
       1366,
       768
-    ]
+    ],
+    "quality": 82
   },
   {
     "source": "assets/thumbs/YouTube_Intro.jpg",
     "output": "assets/thumbs/YouTube_Intro.webp",
     "before": 161588,
-    "after": 175932,
+    "after": 121286,
     "dimensions": [
       1366,
       768
-    ]
+    ],
+    "quality": 82
   },
   {
     "source": "assets/thumbs/YouTube_Intro2.jpg",
     "output": "assets/thumbs/YouTube_Intro2.webp",
     "before": 154246,
-    "after": 178816,
+    "after": 123418,
     "dimensions": [
       1368,
       770
-    ]
+    ],
+    "quality": 82
   },
   {
     "source": "assets/thumbs/cinematic.jpg",
     "output": "assets/thumbs/cinematic.webp",
     "before": 12304,
-    "after": 9904,
+    "after": 6560,
     "dimensions": [
       387,
       219
-    ]
+    ],
+    "quality": 82
   },
   {
     "source": "assets/thumbs/fashion.jpg",
     "output": "assets/thumbs/fashion.webp",
     "before": 33575,
-    "after": 29536,
+    "after": 19728,
     "dimensions": [
       385,
       684
-    ]
+    ],
+    "quality": 82
   },
   {
     "source": "assets/thumbs/podcast.jpg",
     "output": "assets/thumbs/podcast.webp",
     "before": 42584,
-    "after": 32434,
+    "after": 21362,
     "dimensions": [
       433,
       768
-    ]
+    ],
+    "quality": 82
   },
   {
     "source": "assets/thumbs/promo.jpg",
     "output": "assets/thumbs/promo.webp",
     "before": 31954,
-    "after": 30048,
+    "after": 20220,
     "dimensions": [
       429,
       768
-    ]
+    ],
+    "quality": 82
   },
   {
     "source": "assets/thumbs/reel.jpg",
     "output": "assets/thumbs/reel.webp",
     "before": 78560,
-    "after": 74500,
+    "after": 53184,
     "dimensions": [
       431,
       768
-    ]
+    ],
+    "quality": 82
   },
   {
     "source": "assets/thumbs/reel2.jpg",
     "output": "assets/thumbs/reel2.webp",
     "before": 40590,
-    "after": 39782,
+    "after": 26722,
     "dimensions": [
       428,
       768
-    ]
+    ],
+    "quality": 82
   },
   {
     "source": "assets/thumbs/reel3.jpg",
     "output": "assets/thumbs/reel3.webp",
     "before": 66405,
-    "after": 82892,
+    "after": 59454,
     "dimensions": [
       430,
       768
-    ]
+    ],
+    "quality": 82
   },
   {
     "source": "assets/thumbs/reel4.jpg",
     "output": "assets/thumbs/reel4.webp",
     "before": 22005,
-    "after": 16250,
+    "after": 10916,
     "dimensions": [
       429,
       768
-    ]
+    ],
+    "quality": 82
   },
   {
     "source": "assets/thumbs/talking-head.jpg",
     "output": "assets/thumbs/talking-head.webp",
     "before": 25173,
-    "after": 19752,
+    "after": 12930,
     "dimensions": [
       426,
       768
-    ]
+    ],
+    "quality": 82
   },
   {
     "source": "assets/thumbs/talkinghead2.jpg",
     "output": "assets/thumbs/talkinghead2.webp",
     "before": 32736,
-    "after": 31700,
+    "after": 21534,
     "dimensions": [
       432,
       768
-    ]
+    ],
+    "quality": 82
   },
   {
     "source": "VID-20261124-WA0037.mp4",

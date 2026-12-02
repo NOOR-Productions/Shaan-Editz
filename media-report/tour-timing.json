@@ -1,0 +1,9 @@
+{
+  "decoded_frames": 4760,
+  "fps": 60,
+  "timestamp_step": 256,
+  "time_base": "1/15360",
+  "join_after_frame": 3128,
+  "continuous_timing": true,
+  "decode_errors": false
+}
