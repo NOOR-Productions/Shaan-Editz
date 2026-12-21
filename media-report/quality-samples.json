@@ -1,0 +1,74 @@
+[
+  {
+    "file": "real-estate-tour.mp4",
+    "samples": [
+      {
+        "timestamp": 15.867,
+        "ssim": 0.990823
+      },
+      {
+        "timestamp": 39.667,
+        "ssim": 0.986643
+      },
+      {
+        "timestamp": 63.467,
+        "ssim": 0.988583
+      },
+      {
+        "timestamp": 52.0,
+        "ssim": 0.991501
+      }
+    ]
+  },
+  {
+    "file": "real-estate-townhouse.mp4",
+    "samples": [
+      {
+        "timestamp": 5.473,
+        "ssim": 0.979406
+      },
+      {
+        "timestamp": 13.683,
+        "ssim": 0.975316
+      },
+      {
+        "timestamp": 21.893,
+        "ssim": 0.983548
+      }
+    ]
+  },
+  {
+    "file": "reel2.mp4",
+    "samples": [
+      {
+        "timestamp": 6.647,
+        "ssim": 0.996477
+      },
+      {
+        "timestamp": 16.617,
+        "ssim": 0.990918
+      },
+      {
+        "timestamp": 26.587,
+        "ssim": 0.991085
+      }
+    ]
+  },
+  {
+    "file": "talkinghead2.mp4",
+    "samples": [
+      {
+        "timestamp": 8.5,
+        "ssim": 0.998533
+      },
+      {
+        "timestamp": 21.25,
+        "ssim": 0.987125
+      },
+      {
+        "timestamp": 34.0,
+        "ssim": 0.992891
+      }
+    ]
+  }
+]

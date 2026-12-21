@@ -1,0 +1,5 @@
+exclude:
+  - scripts
+  - media-report
+  - Shaan_Portfolio.zip
+  - .media-work
